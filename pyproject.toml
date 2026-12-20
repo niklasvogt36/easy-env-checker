@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easy-env-checker"
+version = "0.5.3"
+description = "Lightweight Python CLI utility (e7460a) for env checker with clean stdout formatting."
+authors = [{ name = "niklasvogt36" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+env-checker = "env_checker.cli:main"
